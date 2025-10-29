@@ -16,3 +16,4 @@ python-jose[cryptography]
 PyMuPDF
 python-docx
 Pillow
+email-validator
