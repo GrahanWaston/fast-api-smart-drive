@@ -2,7 +2,8 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from .base import Base 
 
-DATABASE_URL = "postgresql://postgres:123@localhost/db_smart_drive_beta"
+DATABASE_URL = "postgresql://postgres:MHWdrHhWHMDOVaCqZJjoLBxeHMgQRIZW@crossover.proxy.rlwy.net:36511/railway"
+# DATABASE_URL = "postgresql://postgres:123@localhost/db_smart_drive_beta"
 
 engine = create_engine(DATABASE_URL, pool_pre_ping=True)
 SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
