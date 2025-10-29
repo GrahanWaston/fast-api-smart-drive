@@ -1,6 +1,8 @@
+import os
 from typing import List
 from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+import uvicorn
 from connection.database import get_db, init_db, save_activity_log
 from routers import directories, documents, metadata, auth, organizations, departments, activity
 import time
@@ -87,3 +89,6 @@ app.include_router(organizations.router)
 app.include_router(departments.router)
 app.include_router(activity.router)
 
+if __name__ == "__main__":
+    port = int(os.environ.get("PORT", 8000)) 
+    uvicorn.run(app, host="0.0.0.0", port=port)
